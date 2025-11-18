@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Coffee List</title>
+</head>
+
+<body>
+  <h1>Coffee List</h1>
+
+  <ul>
+    {% for coffee in coffees %}
+    <li>{{ coffee.name }}: ${{ coffee.price }}</li>
+    {% endfor %}
+  </ul>
+</body>
+
+</html>
